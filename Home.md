@@ -1,6 +1,9 @@
-Welcome to the cursor.api wiki!
+# Welcome to the cursor.api wiki
 
 
-# Commonn Pages:
-What is cursor.api?
-Lua usage
+## Currently Supported coding language's:
+
+Lua
+
+
+More info at their designated pages.
